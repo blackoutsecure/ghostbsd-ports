@@ -63,7 +63,7 @@
         "tsx": "^4.21.0",
         "typescript": "^5.9.3",
         "typescript-eslint": "^8.56",
-        "vite": "^6.4.2",
+        "vite": "^6.4.3",
         "vite-plugin-image-optimizer": "^2.0.3",
         "vite-plugin-svgr": "^4.5.0",
         "vite-tsconfig-paths": "^5.1.4",
@@ -134,7 +134,7 @@
         "use-device-pixel-ratio": "^1.1.2",
         "uuid": "^13.0.0",
         "winston": "^3.19.0",
-        "ws": "^8.19.0",
+        "ws": "^8.21.0",
         "yaml": "^2.8.3"
     },
     "packageManager": "npm@10.9.2",
