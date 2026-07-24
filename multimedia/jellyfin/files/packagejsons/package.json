@@ -70,7 +70,7 @@
     "webpack": "5.99.9",
     "webpack-bundle-analyzer": "4.10.2",
     "webpack-cli": "6.0.1",
-    "webpack-dev-server": "5.2.2",
+    "webpack-dev-server": "5.2.6",
     "webpack-merge": "6.0.1",
     "worker-loader": "3.0.8"
   },
@@ -98,7 +98,7 @@
     "classnames": "2.5.1",
     "core-js": "3.43.0",
     "date-fns": "2.30.0",
-    "dompurify": "2.5.8",
+    "dompurify": "3.4.12",
     "element-closest-polyfill": "1.0.7",
     "epubjs": "0.3.93",
     "escape-html": "1.0.3",
